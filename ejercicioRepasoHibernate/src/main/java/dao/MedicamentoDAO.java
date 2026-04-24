@@ -6,7 +6,7 @@ import org.hibernate.Session;
 import org.hibernate.Transaction;
 
 
-import com.hibernate.util.HibernateUtil;
+import util.HibernateUtil;
 
 import model.Medicamento;
 

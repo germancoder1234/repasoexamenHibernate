@@ -65,14 +65,14 @@ public class AppMedicamento {
 	 */
 	
 	private void mostrarTodo() {
-	/*	med = medicamentoDAO.selectAllMedicamentos();
+		med = medicamentoDAO.selectAllMedicamentos();
 		model.setRowCount(0);
 		
 		for (int i = 0; i < med.size(); i++) {
 			model.addRow(new Object[] { med.get(i).getId(), med.get(i).getNombre(), med.get(i).getFecha(),
 					med.get(i).getFormato() });
 		}
-		*/
+		
 	}
 	
 	
